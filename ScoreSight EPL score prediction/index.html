@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ScoreSight – Football Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>⚽ ScoreSight Prediction System</h1>
+
+<div class="tabs">
+    <button onclick="showTab('match')">Match Prediction</button>
+    <button onclick="showTab('player')">Player Prediction</button>
+</div>
+
+<!-- MATCH PREDICTION -->
+<div id="match" class="card">
+    <h2>Match Outcome Prediction</h2>
+
+    Home Team Wins: <input type="number" id="homeWins"><br>
+    Away Team Wins: <input type="number" id="awayWins"><br><br>
+
+    <button onclick="predictMatch()">Predict Match</button>
+
+    <h3 id="matchResult"></h3>
+</div>
+
+<!-- PLAYER PREDICTION -->
+<div id="player" class="card" style="display:none;">
+    <h2>Player Performance Prediction</h2>
+
+    Appearances: <input type="number" id="apps"><br>
+    Shots: <input type="number" id="shots"><br>
+    Assists: <input type="number" id="assists"><br><br>
+
+    <button onclick="predictPlayer()">Predict Goals</button>
+
+    <h3 id="playerResult"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
